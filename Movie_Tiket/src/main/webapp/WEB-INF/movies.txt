@@ -1,0 +1,3 @@
+The Dark Knight|2h 32m|2008-07-18|Cinema Hall A|A gritty crime thriller about Batman confronting the Joker.|Christian Bale, Heath Ledger|https://images.unsplash.com/photo-1517602302552-471fe67acf66?auto=format&fit=crop&w=800&q=80
+Inception|2h 28m|2010-07-16|Cinema Hall B|A thief enters dreams to steal secrets and plant ideas.|Leonardo DiCaprio, Joseph Gordon-Levitt|https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=80
+Interstellar|2h 49m|2014-11-07|Cinema Hall C|Explorers travel through a wormhole to save humanity.|Matthew McConaughey, Anne Hathaway|https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=80
